@@ -1,0 +1,654 @@
+body {
+    background-color: #0D1117; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #F0F6FC; 
+}
+
+/* FUENTE 1: Para títulos principales de impacto */
+@font-face {
+    font-family: "FUENTE";
+    src: url(Estrella/Estrella-Early.otf);
+}
+
+/* FUENTE 3: Para textos descriptivos, menús y párrafos */
+@font-face {
+    font-family: "FUENTE3";
+    src: url(Glina_Script/Glina\ Script\ em..otf);
+}
+
+/*Barra Superior de Navegación*/
+.barra-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333333; 
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #0D1117; 
+}
+
+.logo-tipo {
+    font-family: "FUENTE";
+    color: #39FF14; 
+    font-size: 45px;
+    margin: 0;
+}
+
+.menu-caja {
+    font-family: "FUENTE3";
+    text-align: center;
+}
+
+.menu-caja a {
+    color: #F0F6FC; 
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.menu-caja a:hover {
+    color: #39FF14; 
+}
+
+.btn-pedir {
+    background-color: #9D4EDD; 
+    color: #000000 !important; 
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.btn-pedir:hover {
+    background-color: #39FF14;
+    color: #0D1117 !important;
+}
+
+.login-icon {
+    width: 35px;
+    height: 35px;
+    display: block;
+}
+
+/*Sección de Bienvenida*/
+.contenido {
+    text-align: center;
+    padding: -100px 10px 60px;
+}
+
+.contenido h2 {
+    font-family: "FUENTE"; 
+    color: #39FF14;
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+.contenido p {
+    font-family: "FUENTE3";
+    font-size: 30px;
+    color: #F0F6FC;
+    margin: 0;
+}
+
+/*Sección Sobre Nosotros*/
+.sobre-nosotros {
+    background-color: #0D1117;
+    margin-bottom: 80px;
+}
+
+.flex-sobre {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.texto-sobre {
+    flex: 1;
+    padding: 40px 60px;
+}
+
+.texto-sobre h2 {
+    font-family: "FUENTE";
+    color: #39FF14; 
+    font-size: 55px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.texto-sobre p {
+    font-family: "FUENTE3"; 
+    font-size: 23px;
+    line-height: 1.7;
+    color: #F0F6FC;
+    margin-bottom: 40px;
+}
+
+/* Imagen Ajustada del Bloque */
+.imagen-sobre {
+    flex: 1;
+    height: 490px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.imagen-sobre img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+/* Botones de Acción */
+.botones-sobre {
+    display: flex;
+    gap: 15px;
+}
+
+.botones-sobre a {
+    font-family: "FUENTE3"; 
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.btn-verde {
+    background-color: #39FF14;
+    color: #0D1117;
+}
+
+.btn-verde:hover {
+    transform: translateY(-3px);
+}
+
+.btn-morado {
+    border: 2px solid #9D4EDD;
+    background-color: transparent;
+    color: #F0F6FC;
+}
+
+.btn-morado:hover {
+    background-color: #9D4EDD;
+    transform: translateY(-3px);
+}
+/* ==========================================================================
+   Sección: ¿Cuál es tu Objetivo?
+   ========================================================================== */
+.seccion-objetivos {
+    padding: 80px 40px;
+    background-color: #0D1117;
+    text-align: center;
+}
+
+.titulo-objetivos {
+    font-family: "FUENTE";
+    color: #39FF14;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo-objetivos {
+    font-family: "FUENTE3";
+    font-size: 22px;
+    color: #F0F6FC;
+    opacity: 0.8;
+    margin-bottom: 50px;
+}
+
+/* Contenedor en Grid (3 columnas en PC) */
+.grid-objetivos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo Base de las Tarjetas */
+.tarjeta-objetivo {
+    background-color: #161B22;
+    border: 1px solid #9d4edd33;
+    padding: 40px 30px;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tarjeta-objetivo h3 {
+    font-family: "FUENTE";
+    color: #39FF14;
+    font-size: 1.8rem;
+    margin: 20px 0 10px 0;
+}
+
+.tarjeta-objetivo p {
+    font-family: "FUENTE3";
+    font-size: 18px;
+    color: #F0F6FC;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    flex-grow: 1; /* Empuja el botón al fondo si los textos tienen diferente longitud */
+}
+
+/* Contenedor de las imágenes/dibujos */
+.contenedor-icono {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icono-objetivo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Efectos Hover para las tarjetas estándar */
+.tarjeta-objetivo:hover {
+    transform: translateY(-5px);
+    border-color: #9D4EDD;
+    box-shadow: 0 8px 25px rgba(157, 78, 221, 0.15);
+}
+
+/* Variación para destacar la tarjeta central (Ganar Músculo) */
+.tarjeta-objetivo.destacado {
+    border-color: #39ff1433;
+}
+
+.tarjeta-objetivo.destacado:hover {
+    border-color: #39FF14;
+    box-shadow: 0 8px 25px rgba(57, 255, 20, 0.15);
+}
+
+/* Botón interno de la tarjeta */
+.btn-tarjeta {
+    font-family: "FUENTE3";
+    text-decoration: none;
+    color: #F0F6FC;
+    border: 2px solid #9D4EDD;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.tarjeta-objetivo:hover .btn-tarjeta {
+    background-color: #9D4EDD;
+    color: #0D1117;
+}
+
+/* Ajuste del botón en la tarjeta destacada */
+.tarjeta-objetivo.destacado .btn-tarjeta {
+    border-color: #39FF14;
+    color: #39FF14;
+}
+
+.tarjeta-objetivo.destacado:hover .btn-tarjeta {
+    background-color: #39FF14;
+    color: #0D1117;
+}
+/* ==========================================================================
+   Sección: ¿Cómo Funciona? (Diseño de Pasos Cronológicos)
+   ========================================================================== */
+.seccion-funcionamiento {
+    padding: 80px 40px;
+    background-color: #0D1117;
+    text-align: center;
+}
+
+.titulo-funcionamiento {
+    font-family: "FUENTE";
+    color: #39FF14;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo-funcionamiento {
+    font-family: "FUENTE3";
+    font-size: 22px;
+    color: #F0F6FC;
+    opacity: 0.8;
+    margin-bottom: 60px;
+}
+
+/* Grid de 4 columnas que baja a 2 o 1 en pantallas pequeñas */
+.grid-funcionamiento {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo individual de cada paso */
+.paso-item {
+    background-color: #161B22;
+    border: 1px solid #333333;
+    padding: 40px 25px;
+    border-radius: 20px;
+    position: relative; /* Para posicionar el número flotante */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* El número flotante superior */
+.paso-numero {
+    position: absolute;
+    top: -20px;
+    background-color: #0D1117;
+    border: 1px solid #333333;
+    color: #F0F6FC;
+    font-family: "FUENTE";
+    font-size: 1.2rem;
+    padding: 5px 15px;
+    border-radius: 50px;
+}
+
+/* Ajuste de contenedores para tus futuras imágenes */
+.paso-contenedor-img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.paso-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.paso-item h3 {
+    font-family: "FUENTE";
+    color: #F0F6FC;
+    font-size: 1.6rem;
+    margin: 15px 0 10px 0;
+}
+
+.paso-item p {
+    font-family: "FUENTE3";
+    font-size: 18px;
+    color: #F0F6FC;
+    opacity: 0.85;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Efecto hover estándar */
+.paso-item:hover {
+    transform: translateY(-5px);
+    border-color: #9D4EDD;
+}
+
+/* Resaltado especial para el Paso de los Envases Retornables (Foco de valor) */
+.paso-item.destacado-paso {
+    border-color: #9d4edd66;
+}
+
+.paso-item.destacado-paso .paso-numero {
+    border-color: #39FF14;
+    color: #39FF14;
+}
+
+.paso-item.destacado-paso h3 {
+    color: #39FF14;
+}
+
+.paso-item.destacado-paso:hover {
+    border-color: #39FF14;
+}
+
+/* ==========================================================================
+   Sección: Los Más Vendidos (Catálogo de Platos)
+   ========================================================================== */
+.seccion-mas-vendidos {
+    padding: 80px 40px;
+    background-color: #0D1117;
+    text-align: center;
+}
+
+.titulo-vendidos {
+    font-family: "FUENTE";
+    color: #39FF14;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo-vendidos {
+    font-family: "FUENTE3";
+    font-size: 22px;
+    color: #F0F6FC;
+    opacity: 0.8;
+    margin-bottom: 60px;
+}
+
+/* Cuadrícula adaptable para las tarjetas de producto */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tarjeta del producto */
+.producto-tarjeta {
+    background-color: #161B22;
+    border: 1px solid #333333;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    text-align: left;
+}
+
+.producto-tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: #9D4EDD; /* Cambia a morado al pasar el ratón */
+}
+
+/* Contenedor superior para la foto */
+.producto-contenedor-img {
+    width: 100%;
+    height: 200px;
+    background-color: #0D1117;
+    overflow: hidden;
+    border-bottom: 1px solid #333333;
+}
+
+.producto-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Bloque de textos internos */
+.producto-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+/* Etiquetas de categoría pequeñas */
+.tag-categoria {
+    font-family: "FUENTE3";
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    width: fit-content;
+    margin-bottom: 12px;
+}
+
+.tag-categoria.humano {
+    background-color: #39ff141a;
+    color: #39FF14;
+    border: 1px solid #39ff1433;
+}
+
+.tag-categoria.mascota {
+    background-color: #9d4edd1a;
+    color: #9D4EDD;
+    border: 1px solid #9d4edd33;
+}
+
+.producto-info h3 {
+    font-family: "FUENTE";
+    color: #F0F6FC;
+    font-size: 1.5rem;
+    margin: 0 0 10px 0;
+}
+
+.detalles-nutricionales {
+    font-family: "FUENTE3";
+    font-size: 16px;
+    color: #F0F6FC;
+    opacity: 0.75;
+    line-height: 1.4;
+    margin: 0 0 25px 0;
+    flex-grow: 1; /* Distribuye el espacio para alinear el pie del producto */
+}
+
+/* Fila inferior: Precio y Botón de Añadir */
+.producto-pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.producto-precio {
+    font-family: "FUENTE";
+    font-size: 1.6rem;
+    color: #39FF14;
+}
+
+.btn-anadir {
+    font-family: "FUENTE3";
+    text-decoration: none;
+    background-color: #9D4EDD;
+    color: #F0F6FC;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: 0.2s;
+}
+
+.btn-anadir:hover {
+    background-color: #39FF14;
+    color: #0D1117;
+}
+
+/* ==========================================================================
+   Añadido de Pago Seguro en el Pie de Página
+   ========================================================================== */
+.pie-pagina {
+    background-color: #161B22; /* Fondo gris oscuro plano */
+    border-top: 1px solid #333333;
+    padding: 50px 40px 20px 40px;
+}
+
+/* Contenedor que divide el Pago Seguro de la Imagen */
+.footer-contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 40px auto;
+    gap: 40px;
+    flex-wrap: wrap; /* Hace que en móviles se ponga uno debajo de otro */
+}
+
+/* Bloque de texto de Pago Seguro */
+.footer-pago-seguro {
+    flex: 1;
+    min-width: 280px;
+    text-align: left;
+}
+
+.footer-pago-seguro h3 {
+    font-family: "FUENTE";
+    color: #39FF14; /* Verde neón para el título */
+    font-size: 1.6rem;
+    margin: 0 0 10px 0;
+}
+
+.footer-pago-seguro p {
+    font-family: "FUENTE3";
+    color: #F0F6FC;
+    font-size: 16px;
+    line-height: 1.5;
+    opacity: 0.85;
+    margin: 0;
+}
+
+/* Contenedor de la imagen de tarjetas */
+.footer-logos-tarjetas {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    justify-content: flex-end; /* Lo alinea totalmente a la derecha en PC */
+    align-items: center;
+}
+
+/* Control estricto de la imagen de métodos de pago */
+.img-metodos-pago {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Reajuste de la barra inferior de copyright */
+.footer-inferior {
+    border-top: 1px solid #333333;
+    padding-top: 20px;
+}
+
+.footer-inferior .info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-family: "FUENTE3";
+    font-size: 16px;
+    color: #F0F6FC;
+}
+
+.footer-inferior .redes a {
+    color: #39FF14;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.footer-inferior .redes a:hover {
+    color: #9D4EDD;
+}
+
+
+

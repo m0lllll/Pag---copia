@@ -1,0 +1,87 @@
+body {
+    background-color: #0D1117;
+    color: #F0F6FC;
+}
+
+.encabezado {
+    text-align: center;
+    padding: 10px 20px 40px;
+}
+
+.encabezado h1 {
+    font-family: "FUENTE";
+    color: #39FF14;
+    font-size: 90px;
+    margin-bottom: 10px;
+}
+
+.encabezado p {
+    font-size: 25px;
+    font-family: "FUENTE3";
+}
+
+/* Distribución en 2 columnas */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 80px;
+    padding: 0 20px;
+}
+
+/* Tarjeta General */
+.tarjeta {
+    background-color: #161B22;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #333333; 
+}
+
+/* Efecto al pasar el ratón  */
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+/* Tarjetas Impares - Estilo Verde */
+.tarjeta:nth-child(odd) h3 {
+    color: #39FF14;
+}
+.tarjeta:nth-child(odd):hover {
+    border-color: #39FF14;
+}
+
+/* Tarjetas Pares - Estilo Morado */
+.tarjeta:nth-child(even) h3 {
+    color: #9D4EDD;
+}
+.tarjeta:nth-child(even):hover {
+    border-color: #9D4EDD;
+}
+
+/* Elementos Internos de la Tarjeta */
+.icono {
+    font-size: 3rem;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.tarjeta h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-weight: bold;
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+}
+
+.tarjeta p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 10px 0;
+    text-align: left;
+}
+

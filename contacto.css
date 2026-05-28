@@ -1,0 +1,105 @@
+/* Estilos Base de la Página */
+body {
+    background-color: #0D1117;
+    color: #F0F6FC;
+}
+
+.encabezado {
+    text-align: center;
+    padding: 10px 20px 40px;
+}
+
+.encabezado h1 {
+    font-family: "FUENTE";
+    color: #39FF14;
+    font-size: 90px;
+    margin-bottom: 10px;
+}
+
+.encabezado p {
+    font-size: 20px;
+}
+
+/* Caja de contacto (Contenedor dividido en 2 columnas en PC) */
+.contacto-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 0 auto 80px;
+    background-color: #161B22;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #333333;
+}
+
+/* Columna Izquierda: Bloque Morado de Información */
+.info-contacto {
+    background-color: #9D4EDD;
+    color: #F0F6FC;
+    padding: 40px;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info-contacto h2 {
+    margin-bottom: 20px;
+    font-size: 50px;
+    font-family: "FUENTE";
+}
+
+.datos p {
+    margin: 15px 0;
+    font-size: 1.1rem;
+}
+
+/* Columna Derecha: Bloque Oscuro del Formulario */
+.formulario-caja {
+    padding: 40px;
+    width: 60%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #F0F6FC;
+}
+
+/* Inputs, Selects y Textareas */
+input, select, textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #0D1117;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    color: #F0F6FC;
+    font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #39FF14; /* El borde cambia a verde al hacer clic */
+}
+
+/* Botón de Enviar (Verde Sólido) */
+.btn-enviar {
+    background-color: #39FF14;
+    color: #0D1117;
+    border: none;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    transform: translateY(-3px);
+}
+

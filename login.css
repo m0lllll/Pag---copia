@@ -1,0 +1,130 @@
+/* ==========================================================================
+   Estilos Específicos de la Pantalla de Login
+   ========================================================================== */
+
+/* Fondo de pantalla completa */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0D1117; /* Fondo oscuro a juego con el sitio */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Caja principal del formulario (Estilo Plano) */
+.login-box {
+    background-color: #161B22; /* Gris oscuro plano */
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #333333; /* Borde sólido básico sin difuminados */
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Control del Icono de Perfil */
+.avatar-caja {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.login-avatar-img {
+    width: 60px;
+    height: 60px;
+    display: block;
+}
+
+/* Título del Login */
+.login-box h2 {
+    font-family: "FUENTE"; /* Uso estricto de la Fuente 1 */
+    color: #39FF14; /* Verde Neón */
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+}
+
+/* Formularios internos */
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    font-family: "FUENTE3"; /* Uso de la Fuente 3 */
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #F0F6FC;
+    font-size: 1.1rem;
+}
+
+input {
+    font-family: "FUENTE3"; /* Uso de la Fuente 3 */
+    padding: 12px;
+    margin-bottom: 25px;
+    background-color: #0D1117;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #F0F6FC;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #39FF14; /* Cambio de borde limpio al hacer foco */
+}
+
+/* Botón Morado de Envío */
+.btn-login {
+    font-family: "FUENTE3"; /* Uso de la Fuente 3 */
+    background-color: #9D4EDD; /* Morado Sólido */
+    color: #F0F6FC;
+    border: none;
+    padding: 14px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+.btn-login:hover {
+    background-color: #39FF14; /* Cambia a verde en hover */
+    color: #0D1117;
+}
+
+/* Enlaces inferiores de ayuda */
+.login-footer {
+    margin-top: 30px;
+    font-family: "FUENTE3"; /* Uso de la Fuente 3 */
+    font-size: 1.1rem;
+}
+
+.login-footer p {
+    color: #F0F6FC;
+    margin-bottom: 15px;
+}
+
+.login-footer a {
+    color: #39FF14;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.login-footer a:hover {
+    color: #9D4EDD;
+}
+
+/* Enlace especial para regresar a la página principal */
+.volver-inicio {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 1rem;
+}
